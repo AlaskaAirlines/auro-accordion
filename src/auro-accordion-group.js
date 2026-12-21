@@ -30,7 +30,7 @@ import AuroLibraryRuntimeUtils from "@aurodesignsystem/auro-library/scripts/util
  * @summary A wrapper that closes other accordions when one opens and shares size, emphasis, and disabled settings.
  * @customElement auro-accordion-group
  *
- * @slot - The `auro-accordion` elements to group.
+ * @slot - The `auro-accordion` elements to group. {@category ui}
  */
 export class AuroAccordionGroup extends LitElement {
   constructor() {
@@ -53,6 +53,7 @@ export class AuroAccordionGroup extends LitElement {
 
       /** 
        * Turns off every accordion in the group. Disabled triggers are shown in a muted color and can't be selected.
+       * @category ui
        */
       disabled: {
         type: Boolean,
@@ -61,6 +62,7 @@ export class AuroAccordionGroup extends LitElement {
 
       /**
        * Adds the emphasis border to every accordion in the group and moves each chevron to the right.
+       * @category ui
        */
       emphasis: {
         type: Boolean,
@@ -69,6 +71,7 @@ export class AuroAccordionGroup extends LitElement {
 
       /**
        * Lets several accordions in the group stay open at the same time. By default, opening one accordion closes the others.
+       * @category behavior
        */
       noToggleExpanded: {
         type: Boolean,
@@ -79,6 +82,7 @@ export class AuroAccordionGroup extends LitElement {
       /**
        * Sets the trigger size for every accordion in the group. Use `sm` for smaller triggers, `lg` for larger ones, or `min` to remove all trigger padding so the slotted content sets each size.
        * @type {'sm' | 'lg' | 'min'}
+       * @category ui
        */
       variant: {
         type: String,

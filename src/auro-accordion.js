@@ -46,8 +46,8 @@ import tokensCss from "./styles/tokens.scss";
  * @summary An accessible accordion with chevron, size, and expand-up options.
  * @customElement auro-accordion
  *
- * @slot - The content revealed when the accordion expands.
- * @slot trigger - The text or content shown in the trigger, such as a short heading. Use presentational content only, because the trigger is a native `<button>`.
+ * @slot - The content revealed when the accordion expands. {@category ui}
+ * @slot trigger - The text or content shown in the trigger, such as a short heading. Use presentational content only, because the trigger is a native `<button>`. {@category ui}
  * @csspart accordion - The wrapper around the trigger and the content.
  * @csspart trigger - The button that expands and collapses the accordion.
  * @csspart chevron - The chevron icon in the trigger. Doesn't exist when `chevron="none"`.
@@ -114,6 +114,7 @@ export class AuroAccordion extends LitElement {
 
       /**
        * Aligns the trigger to the right edge of the accordion's container.
+       * @category ui
        */
       alignRight: {
         type: Boolean,
@@ -124,6 +125,7 @@ export class AuroAccordion extends LitElement {
       /** 
        * Sets where the chevron appears. Use `right` to place it at the right end of the trigger, or `none` to hide it. When not set, the chevron appears before the trigger text.
        * @type {'none' | 'right'}
+       * @category ui
        */
       chevron: {
         type: String,
@@ -132,6 +134,7 @@ export class AuroAccordion extends LitElement {
 
       /** 
        * Turns the accordion off. A disabled trigger is shown in a muted color and can't be selected to expand or collapse the content. Calling `toggle()` or setting `expanded` still works.
+       * @category ui
        */
       disabled: {
         type: Boolean,
@@ -140,6 +143,7 @@ export class AuroAccordion extends LitElement {
 
       /** 
        * Adds a highlighted left border to the trigger and the expanded content. Set `emphasis` on `auro-accordion-group` instead to also move each chevron to the right.
+       * @category ui
        */
       emphasis: {
         type: Boolean,
@@ -148,6 +152,7 @@ export class AuroAccordion extends LitElement {
 
       /**
        * Expands the accordion to show its content.
+       * @category behavior
        */
       expanded: {
         type: Boolean,
@@ -156,6 +161,7 @@ export class AuroAccordion extends LitElement {
 
       /**
        * Reveals the expanded content above the trigger instead of below it.
+       * @category ui
        */
       expandUp: {
         type: Boolean,
@@ -165,6 +171,7 @@ export class AuroAccordion extends LitElement {
 
       /**
        * Marks the accordion as part of a group and adds a divider below it. The group sets this automatically.
+       * @category behavior
        */
       grouped: {
         type: Boolean,
@@ -174,6 +181,7 @@ export class AuroAccordion extends LitElement {
       /**
        * Sets the size of the trigger. Use `sm` for a smaller trigger, `lg` for a larger one, or `min` to remove all trigger padding so the slotted content sets the size, ideally with `chevron="none"`. Omit it for the default, medium size.
        * @type {'sm' | 'lg' | 'min'}
+       * @category ui
        */
       variant: {
         type: String,

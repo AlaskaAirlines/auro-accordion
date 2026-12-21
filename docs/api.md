@@ -18,16 +18,16 @@ An accordion that shows or hides a section of content when someone selects its t
 
 ### Properties and attributes
 
-| Properties | Attributes | Modifiers | Type                  | Default | Description                                                                                                                                                                                                                            |
-| ---------- | ---------- | --------- | --------------------- | ------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| alignRight | alignright |           | boolean               |         | Aligns the trigger to the right edge of the accordion's container.                                                                                                                                                                     |
-| chevron    | chevron    |           | `none` \| `right`     |         | Sets where the chevron appears. Use `right` to place it at the right end of the trigger, or `none` to hide it. When not set, the chevron appears before the trigger text.                                                              |
-| disabled   | disabled   |           | boolean               |         | Turns the accordion off. A disabled trigger is shown in a muted color and can't be selected to expand or collapse the content. Calling `toggle()` or setting `expanded` still works.                                                   |
-| emphasis   | emphasis   |           | boolean               |         | Adds a highlighted left border to the trigger and the expanded content. Set `emphasis` on `auro-accordion-group` instead to also move each chevron to the right.                                                                       |
-| expanded   | expanded   |           | boolean               | `false` | Expands the accordion to show its content.                                                                                                                                                                                             |
-| expandUp   | expandup   |           | boolean               |         | Reveals the expanded content above the trigger instead of below it.                                                                                                                                                                    |
-| grouped    | grouped    |           | boolean               |         | Marks the accordion as part of a group and adds a divider below it. The group sets this automatically.                                                                                                                                 |
-| variant    | variant    |           | `sm` \| `lg` \| `min` |         | Sets the size of the trigger. Use `sm` for a smaller trigger, `lg` for a larger one, or `min` to remove all trigger padding so the slotted content sets the size, ideally with `chevron="none"`. Omit it for the default, medium size. |
+| Properties | Attributes | Modifiers | Type                  | Default | Category | Description                                                                                                                                                                                                                            |
+| ---------- | ---------- | --------- | --------------------- | ------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| alignRight | alignright |           | boolean               |         | ui       | Aligns the trigger to the right edge of the accordion's container.                                                                                                                                                                     |
+| chevron    | chevron    |           | `none` \| `right`     |         | ui       | Sets where the chevron appears. Use `right` to place it at the right end of the trigger, or `none` to hide it. When not set, the chevron appears before the trigger text.                                                              |
+| disabled   | disabled   |           | boolean               |         | ui       | Turns the accordion off. A disabled trigger is shown in a muted color and can't be selected to expand or collapse the content. Calling `toggle()` or setting `expanded` still works.                                                   |
+| emphasis   | emphasis   |           | boolean               |         | ui       | Adds a highlighted left border to the trigger and the expanded content. Set `emphasis` on `auro-accordion-group` instead to also move each chevron to the right.                                                                       |
+| expandUp   | expandup   |           | boolean               |         | ui       | Reveals the expanded content above the trigger instead of below it.                                                                                                                                                                    |
+| variant    | variant    |           | `sm` \| `lg` \| `min` |         | ui       | Sets the size of the trigger. Use `sm` for a smaller trigger, `lg` for a larger one, or `min` to remove all trigger padding so the slotted content sets the size, ideally with `chevron="none"`. Omit it for the default, medium size. |
+| expanded   | expanded   |           | boolean               | `false` | behavior | Expands the accordion to show its content.                                                                                                                                                                                             |
+| grouped    | grouped    |           | boolean               |         | behavior | Marks the accordion as part of a group and adds a divider below it. The group sets this automatically.                                                                                                                                 |
 
 ### Methods
 
@@ -45,10 +45,10 @@ An accordion that shows or hides a section of content when someone selects its t
 
 ### Slots
 
-| Name      | Description                                                                                                                                     |
-| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| (default) | The content revealed when the accordion expands.                                                                                                |
-| trigger   | The text or content shown in the trigger, such as a short heading. Use presentational content only, because the trigger is a native `<button>`. |
+| Name      | Category | Description                                                                                                                                     |
+| --------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| (default) | ui       | The content revealed when the accordion expands.                                                                                                |
+| trigger   | ui       | The text or content shown in the trigger, such as a short heading. Use presentational content only, because the trigger is a native `<button>`. |
 
 ### CSS shadow parts
 
@@ -93,12 +93,12 @@ Groups accordions so that opening one closes the others.
 
 ### Properties and attributes
 
-| Properties       | Attributes       | Modifiers | Type                  | Default | Description                                                                                                                                                                                |
-| ---------------- | ---------------- | --------- | --------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| disabled         | disabled         |           | boolean               |         | Turns off every accordion in the group. Disabled triggers are shown in a muted color and can't be selected.                                                                                |
-| emphasis         | emphasis         |           | boolean               |         | Adds the emphasis border to every accordion in the group and moves each chevron to the right.                                                                                              |
-| noToggleExpanded | notoggleexpanded |           | boolean               | `false` | Lets several accordions in the group stay open at the same time. By default, opening one accordion closes the others.                                                                      |
-| variant          | variant          |           | `sm` \| `lg` \| `min` |         | Sets the trigger size for every accordion in the group. Use `sm` for smaller triggers, `lg` for larger ones, or `min` to remove all trigger padding so the slotted content sets each size. |
+| Properties       | Attributes       | Modifiers | Type                  | Default | Category | Description                                                                                                                                                                                |
+| ---------------- | ---------------- | --------- | --------------------- | ------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| disabled         | disabled         |           | boolean               |         | ui       | Turns off every accordion in the group. Disabled triggers are shown in a muted color and can't be selected.                                                                                |
+| emphasis         | emphasis         |           | boolean               |         | ui       | Adds the emphasis border to every accordion in the group and moves each chevron to the right.                                                                                              |
+| variant          | variant          |           | `sm` \| `lg` \| `min` |         | ui       | Sets the trigger size for every accordion in the group. Use `sm` for smaller triggers, `lg` for larger ones, or `min` to remove all trigger padding so the slotted content sets each size. |
+| noToggleExpanded | notoggleexpanded |           | boolean               | `false` | behavior | Lets several accordions in the group stay open at the same time. By default, opening one accordion closes the others.                                                                      |
 
 ### Methods
 
@@ -108,6 +108,6 @@ Groups accordions so that opening one closes the others.
 
 ### Slots
 
-| Name      | Description                             |
-| --------- | --------------------------------------- |
-| (default) | The `auro-accordion` elements to group. |
+| Name      | Category | Description                             |
+| --------- | -------- | --------------------------------------- |
+| (default) | ui       | The `auro-accordion` elements to group. |
